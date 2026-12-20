@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Mansoor Ahmad, a 3rd-semester Software Engineering student at Hazara University.">
+  <title>Mansoor Ahmad — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Skip link helps keyboard users jump straight to the content. -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="logo" href="#home" aria-label="Mansoor Ahmad, home">MA<span>.</span></a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero: the short introduction a visitor reads first. -->
+    <section class="hero container" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Hello, I am</p>
+        <h1>Mansoor <span>Ahmad</span></h1>
+        <p class="hero-role">Software Engineering Student</p>
+        <p class="hero-text">
+          I am a 3rd-semester Software Engineering student at Hazara University,
+          learning how core computer science turns into useful, real-world software.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">View my projects</a>
+          <a class="button button-secondary" href="#contact">Get in touch</a>
+        </div>
+      </div>
+
+      <!-- The local profile photo keeps the portfolio personal and offline-friendly. -->
+      <figure class="hero-card reveal">
+        <img
+          class="profile-photo"
+          src="profile.webp"
+          alt="Mansoor Ahmad, Software Engineering student"
+          width="340"
+          height="340"
+          fetchpriority="high"
+        >
+        <figcaption class="profile-details">
+          <strong>Software Engineering Student</strong>
+          <span>C++ · C · OOP · SQL</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">About</p>
+        <h2>Learning by building</h2>
+      </div>
+      <div class="about-grid">
+        <div class="reveal">
+          <p>
+            My studies currently take me through Object-Oriented Programming,
+            Data Structures and Algorithms, Database Management Systems, and
+            modern full-stack web development.
+          </p>
+          <p>
+            I like starting with the logic underneath a problem, then seeing how
+            that logic becomes a working project people can actually use.
+          </p>
+        </div>
+        <dl class="facts reveal">
+          <div><dt>University</dt><dd>Hazara University</dd></div>
+          <div><dt>Program</dt><dd>Software Engineering</dd></div>
+          <div><dt>Semester</dt><dd>3rd</dd></div>
+          <div><dt>Focus</dt><dd>Computer science and full-stack web development</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>Tools I work with</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3>Programming</h3>
+            <ul class="tags">
+              <li>C++</li><li>C</li><li>OOP</li><li>SQL</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Web and data</h3>
+            <ul class="tags">
+              <li>HTML</li><li>CSS</li><li>Next.js</li><li>SQL</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Core concepts</h3>
+            <ul class="tags">
+              <li>OOP</li><li>Data Structures</li><li>Algorithms</li><li>DBMS</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Projects</p>
+        <h2>Things I have built and explored</h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <p class="project-type">DSA course project · C++</p>
+          <h3>Hospital Management System</h3>
+          <p>
+            A Data Structures and Algorithms course project that applies core data
+            structures to hospital records and appointments in C++.
+          </p>
+          <a href="https://github.com/manso1083" target="_blank" rel="noopener noreferrer">See my GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project-card reveal">
+          <p class="project-type">CodeAlpha · JavaScript</p>
+          <h3>CodeAlpha Calculator</h3>
+          <p>
+            A calculator built for a CodeAlpha frontend development task, using the
+            fundamentals of layout, styling, and JavaScript interaction.
+          </p>
+          <a href="https://github.com/manso1083/CodeAlpha_Calculator" target="_blank" rel="noopener noreferrer">View the repository <span aria-hidden="true">↗</span></a>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section section-alt" id="resume">
+      <div class="container resume-panel reveal">
+        <div>
+          <p class="eyebrow">Resume</p>
+          <h2>A clean, printable summary</h2>
+          <p>
+            My education, skills, and projects on one page. Open it in the browser
+            and use Print to save it as a PDF.
+          </p>
+        </div>
+        <a class="button button-primary" href="resume.html">Open resume</a>
+      </div>
+    </section>
+
+    <section class="section container contact" id="contact">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's connect</h2>
+        <p>You can find my code on GitHub and connect with me on LinkedIn.</p>
+      </div>
+      <div class="contact-links reveal">
+        <a class="contact-card" href="https://github.com/manso1083" target="_blank" rel="noopener noreferrer">
+          <strong>GitHub</strong><span>github.com/manso1083</span>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/mansoor-ahmad-8641aa450" target="_blank" rel="noopener noreferrer">
+          <strong>LinkedIn</strong><span>Mansoor Ahmad</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Mansoor Ahmad. Built with HTML, CSS, and JavaScript.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
